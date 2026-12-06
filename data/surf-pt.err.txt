@@ -1,27 +1,28 @@
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=36.904&longitude=-7.898&timezone=Europe/Lisbon&
-buoy Leixões 1.55m @ 8.9s age 94min consensus 1.56 bias 1.01 per model {'best_match': 0.94, 'ecmwf_wam025': 1.03, 'ncep_gfswave025': 1.06, 'copernicus_ibi': 0.99}
-buoy Nazaré 1.3m @ 10.5s age 31min consensus 1.47 bias 1.13 per model {'best_match': 1.11, 'ecmwf_wam025': 1.14, 'ncep_gfswave025': 1.14, 'copernicus_ibi': 1.15}
-buoy Sines 0.97m @ 7.4s age 94min consensus 1.14 bias 1.18 per model {'best_match': 1.15, 'ecmwf_wam025': 1.15, 'ncep_gfswave025': 1.24, 'copernicus_ibi': 1.14}
-buoy Faro 1.13m @ 4.6s age 94min consensus 0.82 bias 0.73 per model {'best_match': 0.9, 'ncep_gfswave025': 0.64, 'copernicus_ibi': 0.63}
+WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=39.55&longitude=-9.2&timezone=Europe/Lisbon&for
+buoy Leixões 1.99m @ 10.1s age 145min consensus 1.88 bias 0.94 per model {'best_match': 0.92, 'ecmwf_wam025': 0.95, 'ncep_gfswave025': 0.88, 'copernicus_ibi': 1.01}
+buoy Nazaré 1.8m @ 10.5s age 22min consensus 1.79 bias 0.99 per model {'best_match': 0.98, 'ecmwf_wam025': 0.92, 'copernicus_ibi': 1.09}
+buoy Sines 1.79m @ 11.1s age 85min consensus 1.7 bias 0.95 per model {'best_match': 1.01, 'ecmwf_wam025': 0.94, 'ncep_gfswave025': 0.87, 'copernicus_ibi': 0.98}
+buoy Faro 0.55m @ 4.5s age 85min consensus 0.63 bias 1.15 per model {'best_match': 1.38, 'ncep_gfswave025': 1.16, 'copernicus_ibi': 0.89}
 live wind: 12 station readings, 41 spots covered
 copernicus IBI loaded for 57 spots (0.2h old)
-model weights from buoy record: {'leixoes': {'best_match': 1.1, 'ecmwf_wam025': 1.07, 'ncep_gfswave025': 0.72, 'copernicus_ibi': 1.11}, 'nazare': {'best_match': 1.0, 'ecmwf_wam025': 1.22, 'ncep_gfswave025': 0.51, 'copernicus_ibi': 1.27}, 'sines': {'best_match': 0.68, 'ecmwf_wam025': 1.29, 'ncep_gfswave025': 0.81, 'copernicus_ibi': 1.22}, 'faro': {'best_match': 1.07, 'ncep_gfswave025': 1.21, 'copernicus_ibi': 0.73}}
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=41.682&longitude=-8.833&timezone=Europe/Lisbon&
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=41.008&longitude=-8.647&timezone=Europe/Lisbon&
-no marine data for Espinho (Baía)
+model weights from buoy record: {'leixoes': {'best_match': 1.1, 'ecmwf_wam025': 1.07, 'ncep_gfswave025': 0.72, 'copernicus_ibi': 1.11}, 'nazare': {'best_match': 1.0, 'ecmwf_wam025': 1.22, 'ncep_gfswave025': 0.5, 'copernicus_ibi': 1.27}, 'sines': {'best_match': 0.68, 'ecmwf_wam025': 1.29, 'ncep_gfswave025': 0.81, 'copernicus_ibi': 1.23}, 'faro': {'best_match': 1.05, 'ncep_gfswave025': 1.22, 'copernicus_ibi': 0.73}}
+WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=41.773&longitude=-8.873&timezone=Europe/Lisbon&
+WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=41.176&longitude=-8.693&timezone=Europe/Lisbon&
 WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=40.618&longitude=-8.755&timezone=Europe/Lisbon&
 WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=39.6&longitude=-9.076&timezone=Europe/Lisbon&fo
 WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=39.349&longitude=-9.367&timezone=Europe/Lisbon&
-no marine data for Molhe Leste
 WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=39.14&longitude=-9.379&timezone=Europe/Lisbon&f
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=38.982&longitude=-9.423&timezone=Europe/Lisbon&
+no marine data for Santa Cruz – Praia da Física
+WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=38.988&longitude=-9.42&timezone=Europe/Lisbon&f
 WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=38.732&longitude=-9.474&timezone=Europe/Lisbon&
+no marine data for Guincho
 WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=38.645&longitude=-9.242&timezone=Europe/Lisbon&
 no marine data for Caparica – CDS / Praia do Norte
 WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=37.857&longitude=-8.794&timezone=Europe/Lisbon&
 no marine data for Porto Covo
 WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=37.652&longitude=-8.802&timezone=Europe/Lisbon&
+no marine data for Almograve
 WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=37.343&longitude=-8.854&timezone=Europe/Lisbon&
+no marine data for Monte Clérigo
 WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=37.116&longitude=-8.535&timezone=Europe/Lisbon&
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=37.006&longitude=-8.948&timezone=Europe/Lisbon&
-no marine data for Tonel
+WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=37.026&longitude=-8.965&timezone=Europe/Lisbon&
