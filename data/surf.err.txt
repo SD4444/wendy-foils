@@ -1,17 +1,14 @@
-buoy Cap Ferret 0.5m @ 9.1s age 21min consensus 0.71 bias 1.42 per model {'best_match': 1.48, 'ecmwf_wam025': 1.4, 'ncep_gfswave025': 1.36, 'copernicus_ibi': 1.44}
-buoy Anglet 0.6m @ 10.9s age 21min consensus 0.71 bias 1.18 per model {'best_match': 1.13, 'ecmwf_wam025': 1.17, 'copernicus_ibi': 1.23}
-buoy Saint-Jean-de-Luz 0.5m @ 10.6s age 21min consensus 0.67 bias 1.34 per model {'best_match': 1.24, 'ecmwf_wam025': 1.4, 'ncep_gfswave025': 1.28, 'copernicus_ibi': 1.46}
+buoy Cap Ferret 0.8m @ 6.4s age 17min consensus 0.98 bias 1.22 per model {'best_match': 1.22, 'ecmwf_wam025': 1.3, 'ncep_gfswave025': 1.15, 'copernicus_ibi': 1.21}
+buoy Anglet 0.6m @ 11.9s age 17min consensus 0.68 bias 1.13 per model {'best_match': 1.17, 'ecmwf_wam025': 1.07, 'copernicus_ibi': 1.15}
+buoy Saint-Jean-de-Luz 0.6m @ 12.4s age 17min consensus 0.62 bias 1.03 per model {'best_match': 0.97, 'ecmwf_wam025': 1.07, 'ncep_gfswave025': 0.93, 'copernicus_ibi': 1.15}
 live wind: 9 station readings, 22 spots covered
 copernicus IBI loaded for 36 spots (0.0h old)
-model weights from buoy record: {'cap_ferret': {'best_match': 0.81, 'ecmwf_wam025': 0.81, 'ncep_gfswave025': 0.96, 'copernicus_ibi': 1.41}, 'anglet': {'best_match': 0.94, 'ecmwf_wam025': 0.68, 'copernicus_ibi': 1.38}, 'sjdl': {'best_match': 1.29, 'ecmwf_wam025': 0.66, 'ncep_gfswave025': 1.21, 'copernicus_ibi': 0.84}}
+model weights from buoy record: {'cap_ferret': {'best_match': 0.82, 'ecmwf_wam025': 0.81, 'ncep_gfswave025': 0.97, 'copernicus_ibi': 1.41}, 'anglet': {'best_match': 0.94, 'ecmwf_wam025': 0.69, 'copernicus_ibi': 1.38}, 'sjdl': {'best_match': 1.29, 'ecmwf_wam025': 0.66, 'ncep_gfswave025': 1.21, 'copernicus_ibi': 0.84}}
 WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=45.483&longitude=-1.15&timezone=Europe/Paris&fo
-no marine data for L'Amélie
 WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=45.085&longitude=-1.19&timezone=Europe/Paris&fo
 WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=44.67&longitude=-1.253&timezone=Europe/Paris&fo
-no marine data for La Garonne / Le Petit Train
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=44.092&longitude=-1.325&timezone=Europe/Paris&f
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=43.788&longitude=-1.415&timezone=Europe/Paris&f
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=43.642&longitude=-1.447&timezone=Europe/Paris&f
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://api.open-meteo.com/v1/forecast?latitude=43.565&longitude=-1.485&timezone=Europe/Paris&foreca
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=43.477&longitude=-1.567&timezone=Europe/Paris&f
-no marine data for Biarritz – Côte des Basques
+WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://api.open-meteo.com/v1/forecast?latitude=44.092&longitude=-1.325&timezone=Europe/Paris&foreca
+WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=43.712&longitude=-1.435&timezone=Europe/Paris&f
+WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=43.565&longitude=-1.485&timezone=Europe/Paris&f
+no marine data for Ondres-Océan
+WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=43.485&longitude=-1.559&timezone=Europe/Paris&f

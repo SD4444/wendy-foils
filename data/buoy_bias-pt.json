@@ -1182,6 +1182,15 @@
     "ncep_gfswave025": 0.97,
     "copernicus_ibi": 1.19
    }
+  },
+  "2026-12-09": {
+   "bias": 1.01,
+   "models": {
+    "best_match": 1.0,
+    "ecmwf_wam025": 1.03,
+    "ncep_gfswave025": 0.97,
+    "copernicus_ibi": 1.04
+   }
   }
  },
  "sines": {
