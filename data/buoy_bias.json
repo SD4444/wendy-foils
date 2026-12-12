@@ -727,6 +727,15 @@
     "ncep_gfswave025": 1.11,
     "copernicus_ibi": 1.14
    }
+  },
+  "2026-12-12": {
+   "bias": 1.0,
+   "models": {
+    "best_match": 1.07,
+    "ecmwf_wam025": 1.05,
+    "ncep_gfswave025": 0.88,
+    "copernicus_ibi": 1.01
+   }
   }
  },
  "anglet": {
@@ -1193,6 +1202,14 @@
     "best_match": 1.15,
     "ecmwf_wam025": 1.21,
     "copernicus_ibi": 1.18
+   }
+  },
+  "2026-12-12": {
+   "bias": 0.99,
+   "models": {
+    "best_match": 0.97,
+    "ecmwf_wam025": 1.02,
+    "copernicus_ibi": 0.98
    }
   }
  },
@@ -1911,6 +1928,15 @@
     "best_match": 1.04,
     "ecmwf_wam025": 1.21,
     "ncep_gfswave025": 0.96,
+    "copernicus_ibi": 1.14
+   }
+  },
+  "2026-12-12": {
+   "bias": 1.06,
+   "models": {
+    "best_match": 1.02,
+    "ecmwf_wam025": 1.22,
+    "ncep_gfswave025": 0.88,
     "copernicus_ibi": 1.14
    }
   }
