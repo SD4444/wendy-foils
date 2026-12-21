@@ -1,1 +1,1 @@
-cams: 133 urls, {'live': 47, 'unknown': 76, 'stale': 8, 'down': 2}; best cam not live for: La Salie Nord / Sud: stale; Saint-Girons / La Lette Blanche: stale (951h); Capbreton – Santocha / La Piste: stale (39h); Capbreton – Le Prévent: stale (39h); Ericeira – São Lourenço: down
+cams: 133 urls, {'live': 49, 'unknown': 78, 'stale': 6}; best cam not live for: La Salie Nord / Sud: stale; Saint-Girons / La Lette Blanche: stale (976h)
