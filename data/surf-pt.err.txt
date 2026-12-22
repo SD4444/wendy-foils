@@ -1,19 +1,7 @@
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=37.921&longitude=-8.929&timezone=Europe/Lisbon&
-buoy Leixões 3.75m @ 14.3s age 126min consensus 3.86 bias 1.03 per model {'best_match': 0.99, 'ecmwf_wam025': 1.05, 'ncep_gfswave025': 0.91, 'copernicus_ibi': 1.16}
-buoy Nazaré 4.3m @ 14.6s age 63min consensus 4.08 bias 0.95 per model {'best_match': 1.0, 'ecmwf_wam025': 0.96, 'ncep_gfswave025': 0.78, 'copernicus_ibi': 1.05}
-buoy Sines 3.46m @ 15.4s age 96min consensus 3.42 bias 0.99 per model {'best_match': 1.07, 'ncep_gfswave025': 0.91, 'copernicus_ibi': 0.98}
-buoy Faro 0.96m @ 15.4s age 96min consensus 1.15 bias 1.2 per model {'best_match': 1.29, 'ncep_gfswave025': 1.44, 'copernicus_ibi': 0.85}
+buoy Leixões 3.46m @ 11.8s age 79min consensus 2.99 bias 0.86 per model {'best_match': 0.87, 'ecmwf_wam025': 0.88, 'ncep_gfswave025': 0.82, 'copernicus_ibi': 0.88}
+buoy Nazaré 2.6m @ 11.0s age 45min consensus 2.76 bias 1.06 per model {'best_match': 1.12, 'ecmwf_wam025': 1.04, 'ncep_gfswave025': 0.94, 'copernicus_ibi': 1.15}
+buoy Sines 1.94m @ 12.5s age 79min consensus 2.24 bias 1.15 per model {'best_match': 1.21, 'ecmwf_wam025': 1.16, 'ncep_gfswave025': 1.06, 'copernicus_ibi': 1.18}
+buoy Faro 1.08m @ 4.0s age 79min consensus 1.05 bias 0.97 per model {'best_match': 1.26, 'ncep_gfswave025': 0.85, 'copernicus_ibi': 0.81}
 live wind: 16 station readings, 46 spots covered
-copernicus IBI loaded for 57 spots (0.1h old)
-model weights from buoy record: {'leixoes': {'best_match': 1.1, 'ecmwf_wam025': 1.09, 'ncep_gfswave025': 0.7, 'copernicus_ibi': 1.1}, 'nazare': {'best_match': 1.02, 'ecmwf_wam025': 1.24, 'ncep_gfswave025': 0.49, 'copernicus_ibi': 1.25}, 'sines': {'best_match': 0.69, 'ecmwf_wam025': 1.28, 'ncep_gfswave025': 0.82, 'copernicus_ibi': 1.21}, 'faro': {'best_match': 1.11, 'ncep_gfswave025': 1.14, 'copernicus_ibi': 0.75}}
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://api.open-meteo.com/v1/forecast?latitude=41.008&longitude=-8.647&timezone=Europe/Lisbon&forec
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=39.756&longitude=-9.034&timezone=Europe/Lisbon&
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=39.349&longitude=-9.367&timezone=Europe/Lisbon&
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=39.013&longitude=-9.423&timezone=Europe/Lisbon&
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=38.732&longitude=-9.474&timezone=Europe/Lisbon&
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=38.575&longitude=-9.199&timezone=Europe/Lisbon&
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://api.open-meteo.com/v1/forecast?latitude=37.722&longitude=-8.79&timezone=Europe/Lisbon&foreca
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=37.343&longitude=-8.854&timezone=Europe/Lisbon&
-no marine data for Monte Clérigo
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=37.108&longitude=-8.94&timezone=Europe/Lisbon&f
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=37.005&longitude=-8.94&timezone=Europe/Lisbon&f
+copernicus IBI loaded for 57 spots (0.0h old)
+model weights from buoy record: {'leixoes': {'best_match': 1.1, 'ecmwf_wam025': 1.1, 'ncep_gfswave025': 0.7, 'copernicus_ibi': 1.11}, 'nazare': {'best_match': 1.02, 'ecmwf_wam025': 1.25, 'ncep_gfswave025': 0.49, 'copernicus_ibi': 1.24}, 'sines': {'best_match': 0.69, 'ecmwf_wam025': 1.28, 'ncep_gfswave025': 0.82, 'copernicus_ibi': 1.21}, 'faro': {'best_match': 1.1, 'ncep_gfswave025': 1.15, 'copernicus_ibi': 0.75}}
