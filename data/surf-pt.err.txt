@@ -1,25 +1,6 @@
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=37.921&longitude=-8.929&timezone=Europe/Lisbon&
-buoy Leixões 3.16m @ 13.3s age 96min consensus 2.55 bias 0.81 per model {'best_match': 0.77, 'ecmwf_wam025': 0.87, 'ncep_gfswave025': 0.71, 'copernicus_ibi': 0.87}
-buoy Nazaré 2.8m @ 11.4s age 33min consensus 2.68 bias 0.96 per model {'best_match': 0.97, 'ecmwf_wam025': 0.99, 'ncep_gfswave025': 0.79, 'copernicus_ibi': 1.08}
-buoy Sines 1.64m @ 10.5s age 96min consensus 1.78 bias 1.09 per model {'best_match': 1.15, 'ecmwf_wam025': 1.06, 'copernicus_ibi': 1.05}
-buoy Faro 0.66m @ 11.8s age 96min consensus 0.64 bias 0.97 per model {'best_match': 1.24, 'ncep_gfswave025': 1.0, 'copernicus_ibi': 0.68}
-live wind: 6 station readings, 18 spots covered
-copernicus IBI loaded for 57 spots (0.2h old)
-model weights from buoy record: {'leixoes': {'best_match': 1.07, 'ecmwf_wam025': 1.12, 'ncep_gfswave025': 0.67, 'copernicus_ibi': 1.13}, 'nazare': {'best_match': 1.03, 'ecmwf_wam025': 1.25, 'ncep_gfswave025': 0.49, 'copernicus_ibi': 1.24}, 'sines': {'best_match': 0.69, 'ecmwf_wam025': 1.28, 'ncep_gfswave025': 0.82, 'copernicus_ibi': 1.21}, 'faro': {'best_match': 1.1, 'ncep_gfswave025': 1.16, 'copernicus_ibi': 0.74}}
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=41.682&longitude=-8.833&timezone=Europe/Lisbon&
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=41.176&longitude=-8.693&timezone=Europe/Lisbon&
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=40.618&longitude=-8.755&timezone=Europe/Lisbon&
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=39.6&longitude=-9.076&timezone=Europe/Lisbon&fo
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=39.374&longitude=-9.336&timezone=Europe/Lisbon&
-no marine data for Lagide
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=39.345&longitude=-9.364&timezone=Europe/Lisbon&
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://api.open-meteo.com/v1/forecast?latitude=39.013&longitude=-9.423&timezone=Europe/Lisbon&forec
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=38.957&longitude=-9.418&timezone=Europe/Lisbon&
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://api.open-meteo.com/v1/forecast?latitude=38.693&longitude=-9.37&timezone=Europe/Lisbon&foreca
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://api.open-meteo.com/v1/forecast?latitude=38.575&longitude=-9.199&timezone=Europe/Lisbon&forec
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=37.783&longitude=-8.802&timezone=Europe/Lisbon&
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://api.open-meteo.com/v1/forecast?latitude=37.523&longitude=-8.788&timezone=Europe/Lisbon&forec
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://api.open-meteo.com/v1/forecast?latitude=37.293&longitude=-8.866&timezone=Europe/Lisbon&forec
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=37.087&longitude=-8.726&timezone=Europe/Lisbon&
-no marine data for Praia da Luz
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=37.006&longitude=-7.994&timezone=Europe/Lisbon&
+buoy Nazaré 3.1m @ 20.1s age 45min consensus 2.92 bias 0.94 per model {'best_match': 0.93, 'ecmwf_wam025': 0.96, 'ncep_gfswave025': 0.97, 'copernicus_ibi': 0.92}
+buoy Sines 1.51m @ 8.0s age 108min consensus 2.04 bias 1.35 per model {'best_match': 1.35, 'ecmwf_wam025': 1.26, 'ncep_gfswave025': 1.63, 'copernicus_ibi': 1.17}
+buoy Faro 1.38m @ 5.6s age 108min consensus 0.88 bias 0.64 per model {'best_match': 0.78, 'ncep_gfswave025': 0.8, 'copernicus_ibi': 0.33}
+live wind: 5 station readings, 16 spots covered
+copernicus IBI loaded for 57 spots (0.1h old)
+model weights from buoy record: {'leixoes': {'best_match': 1.07, 'ecmwf_wam025': 1.12, 'ncep_gfswave025': 0.67, 'copernicus_ibi': 1.13}, 'nazare': {'best_match': 1.03, 'ecmwf_wam025': 1.25, 'ncep_gfswave025': 0.49, 'copernicus_ibi': 1.23}, 'sines': {'best_match': 0.69, 'ecmwf_wam025': 1.28, 'ncep_gfswave025': 0.79, 'copernicus_ibi': 1.23}, 'faro': {'best_match': 1.14, 'ncep_gfswave025': 1.2, 'copernicus_ibi': 0.65}}
