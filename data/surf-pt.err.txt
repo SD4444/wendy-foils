@@ -1,29 +1,29 @@
 WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=37.921&longitude=-8.929&timezone=Europe/Lisbon&
-buoy Nazaré 2.6m @ 14.6s age 51min consensus 2.22 bias 0.85 per model {'best_match': 0.88, 'ecmwf_wam025': 0.88, 'ncep_gfswave025': 0.72, 'copernicus_ibi': 0.94}
-buoy Sines 1.87m @ 15.4s age 85min consensus 2.14 bias 1.14 per model {'ecmwf_wam025': 1.2, 'ncep_gfswave025': 1.04, 'copernicus_ibi': 1.2}
-buoy Faro 1.8m @ 6.7s age 85min consensus 1.33 bias 0.74 per model {'best_match': 0.93, 'ncep_gfswave025': 0.72, 'copernicus_ibi': 0.57}
+buoy Nazaré 1.8m @ 12.2s age 26min consensus 1.59 bias 0.88 per model {'best_match': 0.88, 'ecmwf_wam025': 0.9, 'ncep_gfswave025': 0.82, 'copernicus_ibi': 0.94}
+buoy Sines 1.61m @ 14.3s age 89min consensus 1.51 bias 0.94 per model {'best_match': 0.94, 'ncep_gfswave025': 0.92, 'copernicus_ibi': 0.96}
+buoy Faro 0.83m @ 5.9s age 89min consensus 0.77 bias 0.93 per model {'best_match': 1.13, 'ncep_gfswave025': 0.82, 'copernicus_ibi': 0.83}
 live wind: 5 station readings, 16 spots covered
 copernicus IBI loaded for 57 spots (0.2h old)
-model weights from buoy record: {'leixoes': {'best_match': 1.07, 'ecmwf_wam025': 1.12, 'ncep_gfswave025': 0.67, 'copernicus_ibi': 1.13}, 'nazare': {'best_match': 1.03, 'ecmwf_wam025': 1.25, 'ncep_gfswave025': 0.48, 'copernicus_ibi': 1.24}, 'sines': {'best_match': 0.69, 'ecmwf_wam025': 1.28, 'ncep_gfswave025': 0.8, 'copernicus_ibi': 1.23}, 'faro': {'best_match': 1.16, 'ncep_gfswave025': 1.2, 'copernicus_ibi': 0.64}}
+model weights from buoy record: {'leixoes': {'best_match': 1.07, 'ecmwf_wam025': 1.12, 'ncep_gfswave025': 0.67, 'copernicus_ibi': 1.13}, 'nazare': {'best_match': 1.03, 'ecmwf_wam025': 1.25, 'ncep_gfswave025': 0.48, 'copernicus_ibi': 1.25}, 'sines': {'best_match': 0.7, 'ecmwf_wam025': 1.27, 'ncep_gfswave025': 0.8, 'copernicus_ibi': 1.23}, 'faro': {'best_match': 1.17, 'ncep_gfswave025': 1.19, 'copernicus_ibi': 0.64}}
 WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=41.682&longitude=-8.833&timezone=Europe/Lisbon&
 no marine data for Viana – Cabedelo
 WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=41.008&longitude=-8.647&timezone=Europe/Lisbon&
-no marine data for Espinho (Baía)
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=40.618&longitude=-8.755&timezone=Europe/Lisbon&
+WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=40.138&longitude=-8.864&timezone=Europe/Lisbon&
+no marine data for Cabedelo
 WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=39.374&longitude=-9.336&timezone=Europe/Lisbon&
 no marine data for Lagide
 WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=39.345&longitude=-9.364&timezone=Europe/Lisbon&
 no marine data for Supertubos
 WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=39.013&longitude=-9.423&timezone=Europe/Lisbon&
 no marine data for Ericeira – São Lourenço
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=38.942&longitude=-9.417&timezone=Europe/Lisbon&
-no marine data for Foz do Lizandro
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=38.679&longitude=-9.335&timezone=Europe/Lisbon&
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=38.465&longitude=-9.192&timezone=Europe/Lisbon&
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=37.717&longitude=-8.787&timezone=Europe/Lisbon&
-no marine data for Furnas
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=37.442&longitude=-8.797&timezone=Europe/Lisbon&
-no marine data for Odeceixe
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=37.116&longitude=-8.535&timezone=Europe/Lisbon&
-no marine data for Praia da Rocha
-WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=37.006&longitude=-8.948&timezone=Europe/Lisbon&
+WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=38.957&longitude=-9.418&timezone=Europe/Lisbon&
+WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://api.open-meteo.com/v1/forecast?latitude=38.732&longitude=-9.474&timezone=Europe/Lisbon&forec
+WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=38.575&longitude=-9.199&timezone=Europe/Lisbon&
+no marine data for Fonte da Telha
+WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=37.783&longitude=-8.802&timezone=Europe/Lisbon&
+no marine data for Malhão
+WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=37.523&longitude=-8.788&timezone=Europe/Lisbon&
+no marine data for Zambujeira do Mar
+WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=37.293&longitude=-8.866&timezone=Europe/Lisbon&
+WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://marine-api.open-meteo.com/v1/marine?latitude=37.108&longitude=-8.94&timezone=Europe/Lisbon&f
+WARN fetch failed: <urlopen error _ssl.c:1063: The handshake operation timed out> :: https://api.open-meteo.com/v1/forecast?latitude=37.006&longitude=-8.948&timezone=Europe/Lisbon&forec
