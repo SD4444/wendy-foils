@@ -1,1 +1,1 @@
-cams: 133 urls, {'live': 48, 'unknown': 79, 'stale': 6}; best cam not live for: La Salie Nord / Sud: stale; Saint-Girons / La Lette Blanche: stale (1192h)
+cams: 133 urls, {'live': 49, 'unknown': 78, 'stale': 6}; best cam not live for: La Salie Nord / Sud: stale; Saint-Girons / La Lette Blanche: stale (1216h)
